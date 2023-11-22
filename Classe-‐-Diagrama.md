@@ -1,7 +1,7 @@
 ## Diagrama
 ![GOFO Class Diagram V1 0](https://github.com/Zoinha/Projeto---GOFO/assets/74273099/958c40c9-8c64-45e1-9137-6bd976f6e582)
 
-## Descrição das Classes
+## Descrição
 Id Classe | Nome Classe | Descrição e Responsabilidade
 -- | -- | --
 1 | UserAccount | An abstract class (generalization) that holds the common properties between a Player and a Playground Owner

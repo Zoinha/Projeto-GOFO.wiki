@@ -19,7 +19,7 @@
 
 > 2. ⚙️ Casos de teste
 
-> > 2.1 [📄 CT01 - Adicionar parque]
+> > 2.1 [📄 CT01 - Booking]
 
 
 > 3. ⚙️ Projeto Orientado a Objetos

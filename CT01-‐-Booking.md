@@ -9,7 +9,6 @@ ID | 1 | 2
 -- | -- | --
 Playground Status | disponível | não disponível
 Time Slot | disponível | não disponível
-Emails | válido | válido
 Tecla | Book | Book
 Pós Condição | Mensagem de sucesso | Error: Campo indisponível
 

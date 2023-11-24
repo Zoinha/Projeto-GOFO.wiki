@@ -1,5 +1,3 @@
-
-
 ## Caso de Uso
 User Case ID | UC02
 -- | --

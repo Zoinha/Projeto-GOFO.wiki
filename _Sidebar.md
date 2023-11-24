@@ -45,6 +45,8 @@
 
 > > 2.8 [📄 CT08 - Checking Time Slots](https://github.com/Zoinha/Projeto-GOFO/wiki/CT08-‐-Checking-Time-Slots)
 
+> > 2.9 [📄 CT09 - Suspending Playground](https://github.com/Zoinha/Projeto-GOFO/wiki/CT09-‐-Suspending-Playground)
+
 
 > 3. ⚙️ Projeto Orientado a Objetos
 

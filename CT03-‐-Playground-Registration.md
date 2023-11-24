@@ -9,7 +9,7 @@ Campo | válido | inválido
 -- | -- | --
 Tamanho | válido | inválido
 Preço | válido | inválido
-Pós Condição | Página de informação do campo | ERROR: dados inválidos
+Pós Condição | Página do campo | Dados inválidos
 
 ## Fluxo de teste
 Contador: | 001

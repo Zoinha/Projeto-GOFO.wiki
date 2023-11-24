@@ -31,5 +31,3 @@ Casos de Teste: | Testar o funcionamento para adicionar um campo e ter erro no c
 Pré-Condição: | Proprietário do campo ter uma conta e informar dados errados ou não informar dados
 Procedimento: | 1.O proprietário inicia criando um perfil no aplicativo. 2.Ao solicitar o registro do campo, o proprietário fornece informações sobre o mesmo. 3.O administrador do sistema realiza uma análise minuciosa de todas as informações fornecidas para o campo. 4.Após a análise, o administrador do sistema reprova o registro do campo. 5.O proprietário é notificado
 Resultado Esperado: | Proprietário notificado sobre o reprovação do cadastro, erro no cadastro.
-
-

@@ -6,7 +6,7 @@ Ator | Jogador
 Descrição | Como Jogador, gostaria de buscar por informações de campos para agendar no aplicativo.
 Pré-condição | O jogador deve ser registrado no aplicativo
 Pós-condição | Informar paginas dos campos
-Critério de Aceitação | A aplicação deve permitir que o jogador visualize os campos disponíveis e seus horários, em uma área específica ou em todos os lugares.
+Critério de Aceitação | A aplicação deve permitir que o jogador visualize os campos disponíveis.
 Complexidade | Média
 
 ## Fluxo Principal

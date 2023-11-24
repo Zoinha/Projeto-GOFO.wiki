@@ -4,7 +4,7 @@ User Case ID | UC03
 Identificador | Adicionar campo
 Ator | Proprietário do campo
 Descrição | Como proprietário de um campo, gostaria de inserir as informações do meu campo no aplicativo. Podendo adicionar informações relevantes sobre o campo
-Pré-condição | Informações do parque
+Pré-condição | Informações do campo
 Pós-condição | Pagina do campo
 Critério de Aceitação | Quando ele preenche os campos de informações e clica no botão "Enviar solicitação para o administrador". Então, o sistema enviará a solicitação para o administrador e criará a página do campo
 Complexidade | Média

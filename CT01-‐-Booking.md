@@ -31,5 +31,3 @@ Casos de Teste: | Testar o funcionamento para agendar um campo indisponível no 
 Pré-Condição: | Jogador autenticado no sistema, estar na tela de "Search"/"View Playground" e não ter campo disponível
 Procedimento: | 1.Jogador acessa a parte de reservas do sistema. 2.Personaliza suas escolhas, incluindo data, horário e localização desejados. 3.O sistema verifica a disponibilidade com base nas preferências do jogador. 4.O sistema devolve ao usuário a informação de que não tem campos para agendamento
 Resultado Esperado: | Jogador notificado sobre a falta de campos disponíveis, erro no agendamento.
-
-

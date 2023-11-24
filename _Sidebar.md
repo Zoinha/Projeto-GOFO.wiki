@@ -18,6 +18,8 @@
 
 > > > 1.2.5 [📄 CSU05 – Reporting](https://github.com/Zoinha/Projeto-GOFO/wiki/UC05-‐-Reporting)
 
+> > > 1.2.6 [📄 CSU06 – Cancel Booking](https://github.com/Zoinha/Projeto-GOFO/wiki/UC06-‐-Cancel-booking)
+
 
 > 2. ⚙️ Casos de teste
 

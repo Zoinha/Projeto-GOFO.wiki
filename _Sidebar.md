@@ -35,6 +35,8 @@
 
 > > 2.5 [📄 CT05 - Reporting](https://github.com/Zoinha/Projeto-GOFO/wiki/CT05-‐-Reporting)
 
+> > 2.6 [📄 CT06 - Cancel booking](https://github.com/Zoinha/Projeto-GOFO/wiki/CT06-‐-Cancel-booking)
+
 
 > 3. ⚙️ Projeto Orientado a Objetos
 

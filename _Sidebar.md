@@ -49,6 +49,8 @@
 
 > > 2.9 [📄 CT09 - Suspending Playground](https://github.com/Zoinha/Projeto-GOFO/wiki/CT09-‐-Suspending-Playground)
 
+> > 2.10 [📄 CT10 - Delete Playground](https://github.com/Zoinha/Projeto-GOFO/wiki/CT10-‐-Delete-playground)
+
 
 > 3. ⚙️ Projeto Orientado a Objetos
 

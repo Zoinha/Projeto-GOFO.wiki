@@ -1,20 +1,20 @@
 ### GOFO
 
-[📝 Página Inicial](https://github.com/Zoinha/Projeto-GOFO/wiki/Pagina-Inicial)
+> [📝 Página Inicial](https://github.com/Zoinha/Projeto-GOFO/wiki/Pagina-Inicial)
 
-1. ⚙️ Engenharia de Requisitos
+> 1. ⚙️ Engenharia de Requisitos
 
-1.1 [Catálogo dos Atores](https://github.com/Zoinha/Projeto-GOFO/wiki/Atores)
+> > 1.1 [Catálogo dos Atores](https://github.com/Zoinha/Projeto-GOFO/wiki/Atores)
 
-1.2 [📑 Diagrama dos Casos de Uso](https://github.com/Zoinha/Projeto-GOFO/wiki/Casos-de-Uso-‐-Diagrama)
+> > 1.2 [📑 Diagrama dos Casos de Uso](https://github.com/Zoinha/Projeto-GOFO/wiki/Casos-de-Uso-‐-Diagrama)
 
-1.3.1 [📄 CSU01 – Booking](https://github.com/Zoinha/Projeto-GOFO/wiki/UC01-‐-Booking)
+> > > 1.2.1 [📄 CSU01 – Booking](https://github.com/Zoinha/Projeto-GOFO/wiki/UC01-‐-Booking)
 
-> > > 1.3.2 [📄 CSU02 – Ewallet](https://github.com/Zoinha/Projeto-GOFO/wiki/UC02-‐-Ewallet)
+> > > 1.2.2 [📄 CSU02 – Ewallet](https://github.com/Zoinha/Projeto-GOFO/wiki/UC02-‐-Ewallet)
 
 > > > 1.2.3 [📄 CSU03 – Playground Registration](https://github.com/Zoinha/Projeto-GOFO/wiki/UC03-‐-Playground-Registration)
 
-> > > 1.3.4 [📄 CSU04 – Create Team](https://github.com/Zoinha/Projeto-GOFO/wiki/UC04-‐-Create-Team)
+> > > 1.2.4 [📄 CSU04 – Create Team](https://github.com/Zoinha/Projeto-GOFO/wiki/UC04-‐-Create-Team)
 
 
 > 2. ⚙️ Casos de teste

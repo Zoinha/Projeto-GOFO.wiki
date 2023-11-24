@@ -9,6 +9,7 @@ Campo | válido | inválido
 -- | -- | --
 Tamanho | válido | inválido
 Preço | válido | inválido
+Horários | válido | inválido
 Pós Condição | Página do campo | Dados inválidos
 
 ## Fluxo de teste

@@ -26,6 +26,8 @@
 
 > > > 1.2.9 [📄 UC09 – Suspending Playground](https://github.com/Zoinha/Projeto-GOFO/wiki/UC09-‐-Suspending-Playground)
 
+> > > 1.2.10 [📄 UC10 – Delete Playground](https://github.com/Zoinha/Projeto-GOFO/wiki/UC10-‐-Delete-Playground)
+
 
 > 2. ⚙️ Casos de teste
 

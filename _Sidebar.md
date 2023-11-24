@@ -31,6 +31,8 @@
 
 > > 2.3 [📄 CT03 - Playground Registration](https://github.com/Zoinha/Projeto-GOFO/wiki/CT03-‐-Playground-Registration)
 
+> > 2.4 [📄 CT04 - Create Team](https://github.com/Zoinha/Projeto-GOFO/wiki/CT04-‐-Create-Team)
+
 
 > 3. ⚙️ Projeto Orientado a Objetos
 

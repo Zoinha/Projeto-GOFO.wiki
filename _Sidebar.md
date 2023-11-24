@@ -33,6 +33,8 @@
 
 > > 2.4 [📄 CT04 - Create Team](https://github.com/Zoinha/Projeto-GOFO/wiki/CT04-‐-Create-Team)
 
+> > 2.5 [📄 CT05 - Reporting](https://github.com/Zoinha/Projeto-GOFO/wiki/CT05-‐-Reporting)
+
 
 > 3. ⚙️ Projeto Orientado a Objetos
 

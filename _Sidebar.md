@@ -20,6 +20,8 @@
 
 > > > 1.2.6 [📄 CSU06 – Cancel Booking](https://github.com/Zoinha/Projeto-GOFO/wiki/UC06-‐-Cancel-booking)
 
+> > > 1.2.7 [📄 CSU07 – Search For Playground](https://github.com/Zoinha/Projeto-GOFO/wiki/UC07-‐-Search-For-Playground)
+
 
 > 2. ⚙️ Casos de teste
 

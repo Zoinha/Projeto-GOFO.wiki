@@ -37,6 +37,8 @@
 
 > > 2.6 [📄 CT06 - Cancel booking](https://github.com/Zoinha/Projeto-GOFO/wiki/CT06-‐-Cancel-booking)
 
+> > 2.7 [📄 CT07 - Search For Playground](https://github.com/Zoinha/Projeto-GOFO/wiki/CT07-‐-Search-For-Playground)
+
 
 > 3. ⚙️ Projeto Orientado a Objetos
 

@@ -16,7 +16,7 @@
 
 > > > 1.2.4 [📄 CSU04 – Create Team](https://github.com/Zoinha/Projeto-GOFO/wiki/UC04-‐-Create-Team)
 
-> > > 1.2.4 [📄 CSU05 – Reporting](https://github.com/Zoinha/Projeto-GOFO/wiki/UC05-‐-Reporting)
+> > > 1.2.5 [📄 CSU05 – Reporting](https://github.com/Zoinha/Projeto-GOFO/wiki/UC05-‐-Reporting)
 
 
 > 2. ⚙️ Casos de teste

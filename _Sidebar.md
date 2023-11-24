@@ -29,6 +29,8 @@
 
 > > 2.2 [📄 CT02 - Ewallet](https://github.com/Zoinha/Projeto-GOFO/wiki/CT02-‐-Ewallet)
 
+> > 2.3 [📄 CT03 - Playground Registration](https://github.com/Zoinha/Projeto-GOFO/wiki/CT03-‐-Playground-Registration)
+
 
 > 3. ⚙️ Projeto Orientado a Objetos
 

@@ -25,7 +25,7 @@ Resultado Esperado: | Reserva do campo realizada, registros atualizados e notifi
 Contador: | 002
 -- | --
 Criticidade: | Alta
-Localização: | Aplicativo, Sistema
+Localização: | Aplicativo
 Objetos de Teste: | Agendamento do campo
 Casos de Teste: | Testar o funcionamento para agendar um campo indisponível no momento.
 Pré-Condição: | Jogador autenticado no sistema, estar na tela de "Search"/"View Playground" e não ter campo disponível

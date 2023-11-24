@@ -9,7 +9,8 @@ ID | 1 | 2
 -- | -- | --
 Procura | válido | válido
 Informações | Perto | Longe
-Pós Condição | Mostrar campos perto | Nenhum campo perto 
+Disponibilidade | Sim | não
+Pós Condição | Mostrar campos perto | Nenhum campo por perto e disponível
 
 ## Fluxo de teste
 Contador: | 001

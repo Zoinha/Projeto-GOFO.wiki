@@ -18,5 +18,3 @@ Complexidade | Média
 
 ## App - Protótipo
 ![image](https://github.com/Zoinha/Projeto-GOFO/assets/74273099/6d0417d7-f09e-436e-bf32-4b26bc66a2b4)
-
-

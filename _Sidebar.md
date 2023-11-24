@@ -25,7 +25,7 @@
 
 > 2. ⚙️ Casos de teste
 
-> > 2.1 [📄 CT01 - Booking]
+> > 2.1 [📄 CT01 - Booking](https://github.com/Zoinha/Projeto-GOFO/wiki/CT01-‐-Booking)
 
 
 > 3. ⚙️ Projeto Orientado a Objetos

@@ -9,7 +9,6 @@ ID | 1 | 2
 -- | -- | --
 Playground Status | disponível | não disponível
 Time Slot | disponível | não disponível
-Tecla | Book | Book
 Pós Condição | Mensagem de sucesso | Error: Campo indisponível
 
 ## Fluxo de teste

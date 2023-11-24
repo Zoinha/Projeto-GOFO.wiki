@@ -24,6 +24,8 @@
 
 > > > 1.2.8 [📄 UC08 – Checking Time Slots](https://github.com/Zoinha/Projeto-GOFO/wiki/UC08-‐-Checking-time-slots)
 
+> > > 1.2.9 [📄 UC09 – Suspending Playground](https://github.com/Zoinha/Projeto-GOFO/wiki/UC09-‐-Suspending-Playground)
+
 
 > 2. ⚙️ Casos de teste
 

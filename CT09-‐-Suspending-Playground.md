@@ -7,7 +7,6 @@ Cenário 2 | Fluxo Principal | Fluxo de Exceção
 ## Tabela de Decisão
 Campo | válido | inválido
 -- | -- | --
-Campo | Disponível | indisponível
 Relatórios | Positivos | Negativos
 Suspensão | Negada | Aceita
 Pós Condição | Campo sem suspensão | Campo suspendido
